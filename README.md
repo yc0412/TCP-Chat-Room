@@ -83,16 +83,21 @@
   打包完成後，進入 `dist/` 資料夾並雙擊 `TCP_Secure_PassGen.exe` 即可開啟純圖形化啟動選單。
 
 ## 測試結果
-*(請依序放入以下 4 張操作截圖與測試數據)*
+1.**【TLS伺服器監控台（Server GUI）】**
+<img width="683" height="529" alt="image" src="https://github.com/user-attachments/assets/a55dfe03-ccd7-447c-8aa3-ca1053d2fb47" />
 
-1. **【截圖 1：TLS 伺服器監控台 (Server GUI)】**
-   * 展示啟動伺服器監控台後自動偵測區網 IP、生成 RSA-2048 憑證，並在線上清單中顯示各客戶端實際協商的 `TLSv1.3` 加密協定版本與事件日誌。
-2. **【截圖 2：Tkinter 客戶端 GUI 連線與即時聊天】**
-   * 展示透過「伺服器 IP 輸入框」成功跨電腦連線，並驗證多人即時聊天廣播與「線上名單」查詢功能。
-3. **【截圖 3：遠端密碼生成與一鍵複製功能】**
-   * 展示設定長度 `16` 與 `ALL` 模式後點擊「⚡ 請求生成密碼」，密碼自動顯示於結果框並透過「📋 一鍵複製密碼」成功複製到剪貼簿，且另一位使用者的聊天視窗完全看不到該密碼。
-4. **【截圖 4：AES 本地加密密碼本 (`vault.dat`)】**
-   * 展示輸入「主密碼」解鎖後，成功檢視已儲存的建立時間、用途備註與解密後密碼清單；並驗證直接以記事本開啟 `vault.dat` 時內容為無法辨識的加密密文。
+2.**【Tkinter客戶端GUI連線與即時聊天】**
+<img width="682" height="592" alt="image" src="https://github.com/user-attachments/assets/ec7a70c3-c8c7-4261-a144-d77f22047c48" />
+
+3. **【遠端密碼生成與一鍵複製功能跟加密功能】**
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a513142a-bb7d-4b01-b296-591124c53492" />
+
+4. **【AES 本地加密密碼本 (`vault.dat`)】**
+<img width="1361" height="767" alt="image" src="https://github.com/user-attachments/assets/4b3810ce-69a4-44cf-9a02-292be24c66d8" />
+
+5. **【壓力測試統計圖】**
+<img width="362" height="131" alt="image" src="https://github.com/user-attachments/assets/ddd54130-259a-4ee6-9fbd-f3f7ce10c455" />
+
 
 ### 安全與效能測試數據
 * **封包竊聽測試（Wireshark 抓包驗證）**：開啟 TLS 加密後，擷取本機或區網傳輸封包皆顯示為 `TLSv1.3 Application Data` 加密亂碼，成功防止明文密碼外洩。
