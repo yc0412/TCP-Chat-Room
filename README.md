@@ -97,6 +97,7 @@
 * 🔑 **正式 CA 憑證與雙向認證 (mTLS)**：支援匯入 Let's Encrypt 等正式 SSL 憑證，並加入客戶端憑證驗證機制，取代自簽憑證的 `CERT_NONE` 驗證模式。
 * ⏱️ **剪貼簿自動清除與密碼過期提醒**：在點擊「一鍵複製密碼」後加入倒數計時器（例如 30 秒後自動清空系統剪貼簿），進一步提升日常使用安全性。
 * 📤 **密碼本匯出與備份功能**：支援將加密密碼本匯出為受密碼保護的 CSV 或 JSON 備份檔，方便跨裝置遷移。
+*  **伺服器端密碼強弱檢測**：
 
 ## 參考資料
 * Brandon Rhodes & John Goerzen, *Foundations of Python Network Programming*, Apress.
