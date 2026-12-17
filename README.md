@@ -1,4 +1,4 @@
-# TCP Chat Room
+# TCP 遠端密碼生成器 (TCP Password Generator)
 TCP 遠端密碼生成器 (TCP Password Generator)
 
 作者：謝紹元 (11303043A)、鄭名恩 (11303065A)、薛允承 (11403079A)
