@@ -83,19 +83,24 @@
   打包完成後，進入 `dist/` 資料夾並雙擊 `TCP_Secure_PassGen.exe` 即可開啟純圖形化啟動選單。
 
 ## 測試結果
-1.**【TLS伺服器監控台（Server GUI）】**
+1. **【TLS伺服器監控台（Server GUI）】**
+
 <img width="683" height="529" alt="image" src="https://github.com/user-attachments/assets/a55dfe03-ccd7-447c-8aa3-ca1053d2fb47" />
 
-2.**【Tkinter客戶端GUI連線與即時聊天】**
+2. **【Tkinter客戶端GUI連線與即時聊天】**
+
 <img width="682" height="592" alt="image" src="https://github.com/user-attachments/assets/ec7a70c3-c8c7-4261-a144-d77f22047c48" />
 
 3. **【遠端密碼生成與一鍵複製功能跟加密功能】**
+   
  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a513142a-bb7d-4b01-b296-591124c53492" />
 
-4. **【AES 本地加密密碼本 (`vault.dat`)】**
+5. **【AES 本地加密密碼本 (`vault.dat`)】**
+   
 <img width="1361" height="767" alt="image" src="https://github.com/user-attachments/assets/4b3810ce-69a4-44cf-9a02-292be24c66d8" />
 
-5. **【壓力測試統計圖】**
+7. **【壓力測試統計圖】**
+
 <img width="362" height="131" alt="image" src="https://github.com/user-attachments/assets/ddd54130-259a-4ee6-9fbd-f3f7ce10c455" />
 
 
