@@ -64,24 +64,6 @@
    ```bash
    pip install cryptography
    ```
-2. *(選用)* 若需打包為 Windows 獨立 `.exe` 執行檔，請安裝 `PyInstaller`：
-   ```bash
-   pip install pyinstaller
-   ```
-
-### 執行方式
-* **方式一：透過 Python 啟動圖形選單**
-  ```bash
-  python app_gui.py
-  ```
-  *(執行後會跳出啟動模式視窗，可選擇「1. 啟動伺服器監控台 (Server GUI)」或「2. 啟動客戶端視窗 (Client GUI)」；亦可使用指令參數 `python app_gui.py server` 或 `python app_gui.py client` 快速啟動)*
-
-* **方式二：打包為無黑框 Windows `.exe` 執行檔**
-  ```bash
-  pyinstaller --onefile --noconsole --clean --name TCP_Secure_PassGen app_gui.py
-  ```
-  打包完成後，進入 `dist/` 資料夾並雙擊 `TCP_Secure_PassGen.exe` 即可開啟純圖形化啟動選單。
-
 ## 測試結果
 1. **【TLS伺服器監控台（Server GUI）】**
 
