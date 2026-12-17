@@ -84,6 +84,7 @@ pyinstaller --onefile --console --name TCP_Chat_PassGen app.py
 3. 進入生成的 dist/ 資料夾，直接雙擊 TCP_Chat_PassGen.exe 即可透過選單啟動伺服器或客戶端。
 
 測試結果
+
 <img width="362" height="131" alt="image" src="https://github.com/user-attachments/assets/f8a8cd23-a58e-476e-b3f0-90e45a18e184" />
 
 (請在此處放入終端機或 .exe 雙人對話截圖，以及多執行緒併發壓力測試數據)
