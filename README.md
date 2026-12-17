@@ -99,10 +99,13 @@
    
 <img width="1361" height="767" alt="image" src="https://github.com/user-attachments/assets/4b3810ce-69a4-44cf-9a02-292be24c66d8" />
 
-7. **【壓力測試統計圖】**
+6. **【壓力測試統計圖】**
 
 <img width="362" height="131" alt="image" src="https://github.com/user-attachments/assets/ddd54130-259a-4ee6-9fbd-f3f7ce10c455" />
 
+7. **【生成的密碼強度測試】**
+
+<img width="341" height="284" alt="image" src="https://github.com/user-attachments/assets/f5253b9d-f15c-4c6b-b26b-81b99b1cd32c" />
 
 ### 安全與效能測試數據
 * **封包竊聽測試（Wireshark 抓包驗證）**：開啟 TLS 加密後，擷取本機或區網傳輸封包皆顯示為 `TLSv1.3 Application Data` 加密亂碼，成功防止明文密碼外洩。
