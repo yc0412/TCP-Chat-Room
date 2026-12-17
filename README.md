@@ -103,7 +103,7 @@
 
 <img width="362" height="131" alt="image" src="https://github.com/user-attachments/assets/ddd54130-259a-4ee6-9fbd-f3f7ce10c455" />
 
-7. **【生成的密碼強度測試】**
+7. **【生成的密碼強度測試,使用passcheckr測試】**
 
 <img width="341" height="284" alt="image" src="https://github.com/user-attachments/assets/f5253b9d-f15c-4c6b-b26b-81b99b1cd32c" />
 
